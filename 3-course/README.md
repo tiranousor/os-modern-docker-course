@@ -50,6 +50,7 @@ internet-technologies/
   07/
   08/
   09/
+  10/
 
 computer-graphics/
   01/
@@ -61,6 +62,7 @@ computer-graphics/
   07/
   08/
   09/
+  10/
 ```
 
 В папке работы должны находиться исходный код и `README.md`, если в задании требуется короткое пояснение.
@@ -86,6 +88,7 @@ AI можно использовать для объяснения непоня�
 7. [Клиент и собственный API: fetch, Express и SQLite](internet-technologies/07_frontend_own_api.md)
 8. [Поиск, фильтрация, сортировка и пагинация: API и SQLite](internet-technologies/08_search_sort_pagination.md)
 9. [Транзакции SQLite: целостность данных и атомарные операции](internet-technologies/09_sqlite_transactions.md)
+10. [Автоматические тесты Express API и SQLite](internet-technologies/10_api_automated_tests.md)
 
 ### Компьютерная графика
 
@@ -98,3 +101,4 @@ AI можно использовать для объяснения непоня�
 7. [Геометрические преобразования 2D: матрицы, перенос, масштабирование, поворот](computer-graphics/07_2d_transformations.md)
 8. [Основы 3D-графики: матрицы 4×4 и проекции](computer-graphics/08_3d_wireframe_projection.md)
 9. [Закрашенные 3D-модели: треугольники и Z-буфер](computer-graphics/09_zbuffer_triangles.md)
+10. [Освещение 3D: Ламберт, Flat и Gouraud](computer-graphics/10_lighting_gouraud.md)
